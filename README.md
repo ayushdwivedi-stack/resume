@@ -13,7 +13,7 @@
 - **Achievements:** SIH 2025 Finalist | HackIndia Spark 4 Finalist
 
 ## Contact
-📧 ayushdwivedi8756326270@gmail.com
-🔗 [GitHub](https://github.com/ayushdwivedi-stack) | [LinkedIn](https://linkedin.com/in/ayushdwivedi-stack)
+📧 ayush.patternix@gmail.com
+🔗 [Portfolio](https://ayushdwivedi-stack.github.io/Portfolio/#connect) | [GitHub](https://github.com/ayushdwivedi-stack) | [LinkedIn](https://www.linkedin.com/in/ayush-dwivedi-28a2a5323/)
 
-*Last Updated: 2026-10-24*
+*Last Updated: 2026-11-28*
